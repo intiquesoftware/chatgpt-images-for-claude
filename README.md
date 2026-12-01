@@ -1,6 +1,6 @@
 # chatgpt-images-for-claude
 
-![Distracted boyfriend meme: "You" looks back at "ChatGPT Images" while "Claude" holds your hand](assets/love-triangle-meme.jpg)
+![Love-triangle meme made with ChatGPT Images: "You", a vibe coder holding hands with the orange Claude mascot, looks back at a blue "ChatGPT Images" mascot](assets/love-triangle-meme.jpg)
 
 Do you love using Claude but wish it could generate ChatGPT quality images?
 
